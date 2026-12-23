@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Item helper: item suggestions for League of Legends</title>
+  <meta name="description" content="A Windows window that suggests items during your League of Legends game, with reasons and alternatives.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">ITEM HELPER</a>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header>
+    <img src="assets/icon.png" width="112" height="112" alt="">
+    <h1>Item helper</h1>
+    <p class="lead">Item suggestions for your League of Legends game, <br>with the reasons and the alternatives.</p>
+  </header>
+
+  <p class="note"><strong>Not released yet.</strong> Item helper is a personal project. A public release needs
+  Riot Games' approval, so there is nothing to download here for now.</p>
+
+  <h2>What it does</h2>
+  <p>Item helper is a small Windows window that sits next to your game. It looks up what players of your
+  champion buy and adjusts that for the team in front of you. It never gives a single forced order: every
+  suggestion says why, and other choices stay on screen. You decide what to buy.</p>
+  <ul>
+    <li>A suggested next item, the gold you still need and a second choice.</li>
+    <li>A build path that ticks off what you already own, plus other options.</li>
+    <li>Reasons tied to the enemy team: physical or magic damage, healing, crowd control and so on.</li>
+    <li>What players buy more or less often against your lane opponent.</li>
+    <li>Your choice of the rank the statistics come from, your role and your opponent.</li>
+  </ul>
+
+  <h2>How you use it</h2>
+
+  <section class="step">
+    <div>
+      <h3>1. Start it</h3>
+      <p>Open the app before or during a game. It waits until a game is running. There is no account
+      and no sign-in.</p>
+    </div>
+    <figure><img src="assets/waiting.png" width="460" height="242" alt="The window saying: Waiting for a game"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>2. Read the suggestions</h3>
+      <p>During a game on Summoner's Rift it shows your champion and gold, the enemy team and their items,
+      a suggested next item, a build path and other options. It updates as the game changes.</p>
+      <p>The pictures on this page show a made-up demo game.</p>
+    </div>
+    <figure><img src="assets/build.png" width="460" height="918" alt="A build for Nasus against Aatrox, with reasons and other options"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>3. Change what it compares against</h3>
+      <p>It reads your lane opponent from the game. With the switches you can pick another opponent,
+      another role or statistics from another rank.</p>
+    </div>
+    <figure><img src="assets/choose-opponent.png" width="460" height="430" alt="The open menu for choosing which enemy to build against"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>4. Other modes</h3>
+      <p>On any map other than Summoner's Rift it shows no suggestions and no win rates.</p>
+    </div>
+    <figure><img src="assets/other-maps.png" width="460" height="242" alt="The window saying it only works on Summoner's Rift"></figure>
+  </section>
+
+  <h2>Where the information comes from</h2>
+  <ul>
+    <li><strong>Your game:</strong> Riot's Live Client Data API, on your own computer.</li>
+    <li><strong>Item and champion names and pictures:</strong> Riot's Data Dragon.</li>
+    <li><strong>Win rates and builds:</strong> OP.GG's public MCP server.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not read or change the game's memory.</li>
+    <li>It does not draw inside the game.</li>
+    <li>It does not press keys, move the mouse or buy anything for you.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions and problems:
+  <a href="https://github.com/ArtemisusX/ArtemisusX.github.io/issues">open an issue on GitHub</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    Item helper isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or
+    anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
+    associated properties are trademarks or registered trademarks of Riot Games, Inc.
+  </div>
+</footer>
+</body>
+</html>
