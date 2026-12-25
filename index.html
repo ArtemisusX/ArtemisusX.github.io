@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Item helper: item suggestions for League of Legends</title>
-  <meta name="description" content="A Windows window that suggests items during your League of Legends game, with reasons and alternatives.">
+  <title>Item helper: champion, rune and item suggestions for League of Legends</title>
+  <meta name="description" content="A Windows window that suggests champions, runes and items for your League of Legends game, with reasons and alternatives.">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -22,57 +22,79 @@
   <header>
     <img src="assets/icon.png" width="112" height="112" alt="">
     <h1>Item helper</h1>
-    <p class="lead">Item suggestions for your League of Legends game, <br>with the reasons and the alternatives.</p>
+    <p class="lead">Champion, rune and item suggestions for League of Legends, <br>with the reasons and the alternatives.</p>
   </header>
 
   <p class="note"><strong>Not released yet.</strong> Item helper is a personal project. A public release needs
   Riot Games' approval, so there is nothing to download here for now.</p>
 
   <h2>What it does</h2>
-  <p>Item helper is a small Windows window that sits next to your game. It looks up what players of your
-  champion buy and adjusts that for the team in front of you. It never gives a single forced order: every
-  suggestion says why, and other choices stay on screen. You decide what to buy.</p>
+  <p>Item helper is a small Windows window that sits next to your game. It helps at three moments:
+  choosing a champion, setting up before the game and buying items during it. It never gives a single
+  forced answer: suggestions say why, and other choices stay on screen. You decide.</p>
   <ul>
+    <li>Champion select: several picks for your lane, based on both teams.</li>
+    <li>Rune pages, summoner spells, starting items and skill order, with alternatives.</li>
     <li>A suggested next item, the gold you still need and a second choice.</li>
     <li>A build path that ticks off what you already own, plus other options.</li>
     <li>Reasons tied to the enemy team: physical or magic damage, healing, crowd control and so on.</li>
-    <li>What players buy more or less often against your lane opponent.</li>
+    <li>What players choose more or less often against your lane opponent.</li>
     <li>Your choice of the rank the statistics come from, your role and your opponent.</li>
   </ul>
 
   <h2>How you use it</h2>
+  <p>The pictures on this page show made-up demo games.</p>
 
   <section class="step">
     <div>
       <h3>1. Start it</h3>
-      <p>Open the app before or during a game. It waits until a game is running. There is no account
-      and no sign-in.</p>
+      <p>Open the app before champion select or a game. While it waits, you can type a champion's name to
+      see its runes and skills. There is no account and no sign-in.</p>
     </div>
-    <figure><img src="assets/waiting.png" width="460" height="242" alt="The window saying: Waiting for a game"></figure>
+    <figure><img src="assets/waiting.png" width="460" height="242" alt="The window waiting for a game, with a box for a champion's name"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>2. Read the suggestions</h3>
-      <p>During a game on Summoner's Rift it shows your champion and gold, the enemy team and their items,
-      a suggested next item, a build path and other options. It updates as the game changes.</p>
-      <p>The pictures on this page show a made-up demo game.</p>
+      <h3>2. Champion select</h3>
+      <p>It shows both teams and suggests several champions for your lane, each with its reasons: how it
+      does against the likely lane opponent, who it works well with and what your team is missing.</p>
+      <p>The game does not say which lane an enemy plays, so the app guesses from how often each champion
+      is played where. You can change the guess. You pick your champion yourself.</p>
+    </div>
+    <figure><img src="assets/pick.png" width="460" height="658" alt="Both teams and five suggested champions for the top lane"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>3. Runes and skills</h3>
+      <p>Hover or lock a champion and its rune pages, summoner spells, starting items and skill order are
+      ready, with what players choose against that opponent. You set your runes yourself.</p>
+    </div>
+    <figure><img src="assets/runes.png" width="460" height="790" alt="Rune pages, summoner spells, starting items and skill order for Nasus"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>4. During the game</h3>
+      <p>On Summoner's Rift it shows your champion and gold, the enemy team and their items, a suggested
+      next item, a build path and other options. It updates as the game changes.</p>
     </div>
     <figure><img src="assets/build.png" width="460" height="918" alt="A build for Nasus against Aatrox, with reasons and other options"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>3. Change what it compares against</h3>
-      <p>It reads your lane opponent from the game. With the switches you can pick another opponent,
-      another role or statistics from another rank.</p>
+      <h3>5. Change what it compares against</h3>
+      <p>With the switches you can pick another opponent, another role or statistics from another
+      rank.</p>
     </div>
     <figure><img src="assets/choose-opponent.png" width="460" height="430" alt="The open menu for choosing which enemy to build against"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>4. Other modes</h3>
+      <h3>6. Other modes</h3>
       <p>On any map other than Summoner's Rift it shows no suggestions and no win rates.</p>
     </div>
     <figure><img src="assets/other-maps.png" width="460" height="242" alt="The window saying it only works on Summoner's Rift"></figure>
@@ -80,13 +102,17 @@
 
   <h2>Where the information comes from</h2>
   <ul>
+    <li><strong>Champion select:</strong> the League client's local interface, on your own computer.
+    Riot does not officially support it.</li>
     <li><strong>Your game:</strong> Riot's Live Client Data API, on your own computer.</li>
-    <li><strong>Item and champion names and pictures:</strong> Riot's Data Dragon.</li>
-    <li><strong>Win rates and builds:</strong> OP.GG's public MCP server.</li>
+    <li><strong>Names and pictures:</strong> Riot's Data Dragon.</li>
+    <li><strong>Win rates and other statistics:</strong> OP.GG's public MCP server.</li>
   </ul>
 
   <h2>What it does not do</h2>
   <ul>
+    <li>It does not pick, ban or accept anything for you, or set your runes.</li>
+    <li>It does not show or look up other players' names.</li>
     <li>It does not read or change the game's memory.</li>
     <li>It does not draw inside the game.</li>
     <li>It does not press keys, move the mouse or buy anything for you.</li>

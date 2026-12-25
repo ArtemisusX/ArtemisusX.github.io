@@ -19,9 +19,18 @@
 
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p>Last updated: 23 December 2026</p>
+  <p>Last updated: 26 December 2026</p>
   <p class="note"><strong>In short:</strong> the author of Item helper receives no data from the app. There
   are no accounts, no analytics and no advertising.</p>
+
+  <h2>What the app reads from the League client</h2>
+  <p>While no game is running, the app checks whether the League client is open and in champion select. To
+  connect, it looks up where the running client is installed and reads the temporary password the client
+  writes there for its local interface. It keeps that password in memory and sends it only to your own
+  computer.</p>
+  <p>In champion select it takes champion numbers, lanes, bans and which champions can be picked. The
+  client's answer can also contain account identifiers; the app does not take them, save them or send them
+  anywhere. It only reads: it cannot pick, ban or accept for you.</p>
 
   <h2>What the app reads from your game</h2>
   <p>While a game is running, the app reads the Live Client Data API on your own computer: your champion,
@@ -31,9 +40,10 @@
 
   <h2>What the app sends over the internet</h2>
   <ul>
-    <li><strong>To OP.GG</strong>, to get statistics: champion, role, rank, the champion of your lane
-    opponent and the app's name.</li>
-    <li><strong>To Riot's Data Dragon</strong>, to get item and champion data and pictures.</li>
+    <li><strong>To OP.GG</strong>, to get statistics: champions (yours, and in champion select those
+    picked on either team), role, rank and the app's name.</li>
+    <li><strong>To Riot's Data Dragon</strong>, to get data and pictures for champions, items, runes and
+    spells.</li>
   </ul>
   <p>As with any internet request, these services can see your IP address. Their own privacy policies
   apply to what they do with it.</p>
