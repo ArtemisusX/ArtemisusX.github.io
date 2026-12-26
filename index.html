@@ -35,10 +35,12 @@
   <ul>
     <li>Champion select: several picks for your lane, based on both teams.</li>
     <li>Rune pages, summoner spells, starting items and skill order, with alternatives.</li>
-    <li>A suggested next item, the gold you still need and a second choice.</li>
+    <li>A suggested next item, its parts, the gold you still need and a second choice.</li>
+    <li>It switches to the item whose part you have just bought.</li>
     <li>A build path that ticks off what you already own, plus other options.</li>
     <li>Reasons tied to the enemy team: physical or magic damage, healing, crowd control and so on.</li>
-    <li>What players choose more or less often against your lane opponent.</li>
+    <li>Win rates against your lane opponent, and what players choose more or less often against them.</li>
+    <li>An optional small overlay with just the next item.</li>
     <li>Your choice of the rank the statistics come from, your role and your opponent.</li>
   </ul>
 
@@ -69,32 +71,55 @@
     <div>
       <h3>3. Runes and skills</h3>
       <p>Hover or lock a champion and its rune pages, summoner spells, starting items and skill order are
-      ready, with what players choose against that opponent. You set your runes yourself.</p>
+      ready. You set your runes yourself.</p>
+      <p>The large win rate is against your lane opponent, with the all-opponent one underneath. Where there
+      are too few games against that opponent, the number is grey and says so.</p>
     </div>
-    <figure><img src="assets/runes.png" width="460" height="790" alt="Rune pages, summoner spells, starting items and skill order for Nasus"></figure>
+    <figure><img src="assets/runes.png" width="460" height="889" alt="Rune pages, summoner spells, starting items and skill order for Nasus against Aatrox"></figure>
   </section>
 
   <section class="step">
     <div>
       <h3>4. During the game</h3>
       <p>On Summoner's Rift it shows your champion and gold, the enemy team and their items, a suggested
-      next item, a build path and other options. It updates as the game changes.</p>
+      next item with the parts it is built from, a build path and other options.</p>
+      <p>Win rates are against your lane opponent. The line at the bottom says how often your champion wins
+      that matchup, to compare them with.</p>
     </div>
-    <figure><img src="assets/build.png" width="460" height="918" alt="A build for Nasus against Aatrox, with reasons and other options"></figure>
+    <figure><img src="assets/build.png" width="460" height="974" alt="A build for Nasus against Aatrox, with reasons and other options"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>5. Change what it compares against</h3>
+      <h3>5. It follows what you buy</h3>
+      <p>Buy a part of a different item and it shows that item and its parts instead. The suggestion stays
+      as the other choice.</p>
+    </div>
+    <figure><img src="assets/building.png" width="460" height="974" alt="The window showing Frozen Heart after one of its parts was bought"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>6. The overlay</h3>
+      <p>During a game you can shrink the app to a small see-through panel with the next item and its parts,
+      and drag it where it does not cover anything. It is a separate window kept on top of the game, for
+      borderless mode.</p>
+    </div>
+    <figure><img src="assets/overlay.png" width="250" height="129" alt="A small panel with the next item, its parts and another choice"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>7. Change what it compares against</h3>
       <p>With the switches you can pick another opponent, another role or statistics from another
-      rank.</p>
+      rank. Numbers against one opponent are Emerald+.</p>
     </div>
     <figure><img src="assets/choose-opponent.png" width="460" height="430" alt="The open menu for choosing which enemy to build against"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>6. Other modes</h3>
+      <h3>8. Other modes</h3>
       <p>On any map other than Summoner's Rift it shows no suggestions and no win rates.</p>
     </div>
     <figure><img src="assets/other-maps.png" width="460" height="242" alt="The window saying it only works on Summoner's Rift"></figure>
@@ -114,7 +139,8 @@
     <li>It does not pick, ban or accept anything for you, or set your runes.</li>
     <li>It does not show or look up other players' names.</li>
     <li>It does not read or change the game's memory.</li>
-    <li>It does not draw inside the game.</li>
+    <li>It does not put anything inside the game. The optional overlay is a separate window on top of it.</li>
+    <li>It does not track or time enemy cooldowns.</li>
     <li>It does not press keys, move the mouse or buy anything for you.</li>
   </ul>
 
