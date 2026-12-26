@@ -35,6 +35,7 @@
   <ul>
     <li>Champion select: several picks for your lane, based on both teams.</li>
     <li>Rune pages, summoner spells, starting items and skill order, with alternatives.</li>
+    <li>A click imports a rune page into the League client.</li>
     <li>A suggested next item, its parts, the gold you still need and a second choice.</li>
     <li>It switches to the item whose part you have just bought.</li>
     <li>A build path that ticks off what you already own, plus other options.</li>
@@ -71,11 +72,12 @@
     <div>
       <h3>3. Runes and skills</h3>
       <p>Hover or lock a champion and its rune pages, summoner spells, starting items and skill order are
-      ready. You set your runes yourself.</p>
+      ready. Click a rune page to put it in the League client, in a page of the app's own. Your other rune
+      pages are not changed.</p>
       <p>The large win rate is against your lane opponent, with the all-opponent one underneath. Where there
       are too few games against that opponent, the number is grey and says so.</p>
     </div>
-    <figure><img src="assets/runes.png" width="460" height="889" alt="Rune pages, summoner spells, starting items and skill order for Nasus against Aatrox"></figure>
+    <figure><img src="assets/runes.png" width="460" height="908" alt="Rune pages, summoner spells, starting items and skill order for Garen against Aatrox, with one page imported"></figure>
   </section>
 
   <section class="step">
@@ -127,7 +129,7 @@
 
   <h2>Where the information comes from</h2>
   <ul>
-    <li><strong>Champion select:</strong> the League client's local interface, on your own computer.
+    <li><strong>Champion select and rune import:</strong> the League client's local interface, on your own computer.
     Riot does not officially support it.</li>
     <li><strong>Your game:</strong> Riot's Live Client Data API, on your own computer.</li>
     <li><strong>Names and pictures:</strong> Riot's Data Dragon.</li>
@@ -136,7 +138,7 @@
 
   <h2>What it does not do</h2>
   <ul>
-    <li>It does not pick, ban or accept anything for you, or set your runes.</li>
+    <li>It does not pick, ban or accept anything for you. It sets runes only when you click a page.</li>
     <li>It does not show or look up other players' names.</li>
     <li>It does not read or change the game's memory.</li>
     <li>It does not put anything inside the game. The optional overlay is a separate window on top of it.</li>
