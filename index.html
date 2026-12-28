@@ -34,8 +34,11 @@
   forced answer: suggestions say why, and other choices stay on screen. You decide.</p>
   <ul>
     <li>Champion select: several picks for your lane, based on both teams.</li>
+    <li>A list of the champions you play, which are suggested first.</li>
+    <li>Ban options, with reasons, while your ban is still to come.</li>
     <li>Rune pages, summoner spells, starting items and skill order, with alternatives.</li>
     <li>A click imports a rune page into the League client.</li>
+    <li>A click saves the suggested build as an item set, for the in-game shop.</li>
     <li>A suggested next item, its parts, the gold you still need and a second choice.</li>
     <li>It switches to the item whose part you have just bought.</li>
     <li>A build path that ticks off what you already own, plus other options.</li>
@@ -46,6 +49,8 @@
     <li>For junglers, the two standard first clears.</li>
     <li>An overlay of small panels over the game, with what matters while you play.</li>
     <li>Switches for each overlay panel and for tabs you do not use.</li>
+    <li>Sliders for the overlay's size and opacity, and a key that hides it.</li>
+    <li>An icon by the clock and, if you choose, starting with Windows.</li>
     <li>Your choice of the rank the statistics come from, your role and your opponent.</li>
   </ul>
 
@@ -57,6 +62,8 @@
       <h3>1. Start it</h3>
       <p>Open the app before champion select or a game. While it waits, you can type a champion's name to
       see its runes and skills. There is no account and no sign-in.</p>
+      <p>It has an icon by the clock. If you switch on Start with Windows, it waits there out of sight and
+      appears when champion select or a game starts.</p>
     </div>
     <figure><img src="assets/waiting.png" width="460" height="242" alt="The window waiting for a game, with a box for a champion's name"></figure>
   </section>
@@ -68,25 +75,38 @@
       does against the likely lane opponent, who it works well with and what your team is missing.</p>
       <p>The game does not say which lane an enemy plays, so the app guesses from how often each champion
       is played where. You can change the guess. You pick your champion yourself.</p>
+      <p>Tick the champions you play and they are suggested first, with others after them.</p>
     </div>
-    <figure><img src="assets/pick.png" width="460" height="658" alt="Both teams and five suggested champions for the top lane"></figure>
+    <figure><img src="assets/pick.png" width="460" height="674" alt="Both teams and five suggested champions for the top lane, three of them from the player's own list"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>3. Runes and skills</h3>
+      <h3>3. Ban options</h3>
+      <p>While your ban is still to come, it lists champions worth banning, with reasons: ones that beat the
+      champion you are hovering, or the ones on your list, and ones that are strong or common in your lane.
+      It does not offer a champion a teammate is hovering. You ban yourself.</p>
+    </div>
+    <figure><img src="assets/bans.png" width="460" height="828" alt="Three ban options with their reasons, above the suggested champions"></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <h3>4. Runes and skills</h3>
       <p>Hover or lock a champion and its rune pages, summoner spells, starting items and skill order are
       ready. Click a rune page to put it in the League client, in a page of the app's own. Your other rune
       pages are not changed.</p>
       <p>The large win rate is against your lane opponent, with the all-opponent one underneath. Where there
       are too few games against that opponent, the number is grey and says so.</p>
+      <p>Save build to shop makes an item set of the suggested build, which the in-game shop shows from your
+      next game. Your other item sets are kept as they are.</p>
     </div>
-    <figure><img src="assets/runes.png" width="460" height="908" alt="Rune pages, summoner spells, starting items and skill order for Garen against Aatrox, with one page imported"></figure>
+    <figure><img src="assets/runes.png" width="460" height="948" alt="Rune pages, spells, starting items, the button that saves the build to the shop and the skill order for Garen against Aatrox"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>4. During the game</h3>
+      <h3>5. During the game</h3>
       <p>On Summoner's Rift it shows your champion and gold, the enemy team and their items, a suggested
       next item with the parts it is built from, a build path and other options. It also says where the usual
       skill order puts your next point, and which team is ahead in item value.</p>
@@ -98,7 +118,7 @@
 
   <section class="step">
     <div>
-      <h3>5. It follows what you buy</h3>
+      <h3>6. It follows what you buy</h3>
       <p>Buy a part of a different item and it shows that item and its parts instead. The suggestion stays
       as the other choice.</p>
     </div>
@@ -107,31 +127,33 @@
 
   <section class="step">
     <div>
-      <h3>6. The overlay</h3>
+      <h3>7. The overlay</h3>
       <p>When a game starts, the window makes way by itself for separate see-through panels placed over the
       game: the next item and its parts, your next skill point, and what each player's items cost beside the
       enemy in the same position. Clicks pass through them. A small bar lets you move them or bring the full
       window back. They are ordinary windows kept on top of the game, for borderless mode.</p>
       <p>Junglers also see the two standard first clears in the first four minutes. These are the same for
       every champion and have no win rates.</p>
+      <p>You can set the panels' size and opacity, and hide or show the whole overlay with a key.</p>
     </div>
     <figure style="flex-basis: 542px"><img src="assets/overlay.png" width="542" height="262" alt="Separate panels showing the next item, both teams' item value and the next skill point, with a small bar"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>7. Settings</h3>
+      <h3>8. Settings</h3>
       <p>The gear in the title bar, or on the overlay's bar, switches each overlay panel on or off and hides
-      the Pick and Runes &amp; skills tabs if you do not use them.</p>
-      <p>Item value can be set to show only while you hold Tab, as you do for the scoreboard. For that the
-      app only checks whether Tab is held down.</p>
+      the Pick and Runes &amp; skills tabs if you do not use them. It also has the overlay's size, opacity and
+      hide key, starting with Windows, and keeping the app running when you close the window.</p>
+      <p>Item value can be set to show only while you hold Tab, as you do for the scoreboard. For that and
+      for the hide key, the app only checks whether those keys are held down.</p>
     </div>
-    <figure><img src="assets/settings.png" width="250" height="264" alt="The settings menu, with switches for each overlay panel and for two of the window's tabs"></figure>
+    <figure><img src="assets/settings.png" width="250" height="446" alt="The settings menu: overlay panels, size, opacity, the hide key, window tabs and starting with Windows"></figure>
   </section>
 
   <section class="step">
     <div>
-      <h3>8. Change what it compares against</h3>
+      <h3>9. Change what it compares against</h3>
       <p>With the switches you can pick another opponent, another role or statistics from another
       rank. Numbers against one opponent are Emerald+.</p>
     </div>
@@ -140,7 +162,7 @@
 
   <section class="step">
     <div>
-      <h3>9. Other modes</h3>
+      <h3>10. Other modes</h3>
       <p>On any map other than Summoner's Rift it shows no suggestions and no win rates.</p>
     </div>
     <figure><img src="assets/other-maps.png" width="460" height="242" alt="The window saying it only works on Summoner's Rift"></figure>
@@ -148,7 +170,7 @@
 
   <h2>Where the information comes from</h2>
   <ul>
-    <li><strong>Champion select and rune import:</strong> the League client's local interface, on your own computer.
+    <li><strong>Champion select, rune import and item sets:</strong> the League client's local interface, on your own computer.
     Riot does not officially support it.</li>
     <li><strong>Your game:</strong> Riot's Live Client Data API, on your own computer.</li>
     <li><strong>Names and pictures:</strong> Riot's Data Dragon.</li>
@@ -157,7 +179,9 @@
 
   <h2>What it does not do</h2>
   <ul>
-    <li>It does not pick, ban or accept anything for you. It sets runes only when you click a page.</li>
+    <li>It does not pick, ban or accept anything for you.</li>
+    <li>It changes only two things in the League client, each only when you click: a rune page and an item
+    set of its own.</li>
     <li>It does not show or look up other players' names.</li>
     <li>It does not read or change the game's memory.</li>
     <li>It does not put anything inside the game. The overlay's panels are separate windows on top of it.</li>

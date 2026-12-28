@@ -28,15 +28,22 @@
   connect, it looks up where the running client is installed and reads the temporary password the client
   writes there for its local interface. It keeps that password in memory and sends it only to your own
   computer.</p>
-  <p>In champion select it takes champion numbers, lanes, bans and which champions can be picked. The
-  client's answer can also contain account identifiers; the app does not take them, save them or send them
-  anywhere. It cannot pick, ban or accept for you.</p>
+  <p>In champion select it takes champion numbers, lanes, bans, whether your ban is still to come and which
+  champions can be picked. The client's answer can also contain account identifiers; the app does not take
+  them, save them or send them anywhere. It does not pick, ban or accept for you.</p>
 
   <h2>What the app changes in the League client</h2>
-  <p>Only rune pages, and only when you click one. The app then reads your rune pages to find its own, a
-  page whose name starts with "Item helper", and writes the chosen runes to it, or adds that page if you
-  have a free slot. It selects the page. It does not delete pages or change your other ones, and it does
-  not save your rune pages or send them anywhere.</p>
+  <p>Only rune pages and item sets, and only when you click.</p>
+  <p><strong>Rune pages.</strong> When you click one, the app reads your rune pages to find its own, a page
+  whose name starts with "Item helper", and writes the chosen runes to it, or adds that page if you have a
+  free slot. It selects the page. It does not delete pages or change your other ones, and it does not save
+  your rune pages or send them anywhere.</p>
+  <p><strong>Item sets.</strong> When you click "Save build to shop", the app asks the client for your
+  summoner number, which is needed to find your item sets, and reads your item sets. The client only takes
+  all of them at once, so the app sends your other sets back as they were and adds or replaces only its own
+  set for that champion, named "Item helper: " and the champion. Before that it keeps a copy of the sets as
+  they were in the file item_sets_before.json in its own folder; that copy includes your account number. It
+  sends none of this anywhere else.</p>
 
   <h2>What the app reads from your game</h2>
   <p>While a game is running, the app reads the Live Client Data API on your own computer: your champion,
@@ -44,15 +51,16 @@
   player names. The app uses them only to tell which player is you. It does not save the game data or
   player names, and does not send them anywhere.</p>
 
-  <h2>The Tab key</h2>
-  <p>This applies only if you tick "Only while Tab is held" in the settings. During a game the app then
-  checks whether Tab is held down, and whether Alt is, to leave out Alt+Tab. It uses this only to show or
-  hide the item value panel. It records no key presses and sends nothing about your keyboard anywhere.</p>
+  <h2>Your keyboard</h2>
+  <p>While the overlay is up, the app checks whether the key you chose for hiding it is held down (F8 unless
+  you change it; you can switch this off). If you tick "Only while Tab is held", it also checks whether Tab
+  is held down, and whether Alt is, to leave out Alt+Tab. It uses this only to show or hide the overlay. It
+  records no key presses and sends nothing about your keyboard anywhere.</p>
 
   <h2>What the app sends over the internet</h2>
   <ul>
-    <li><strong>To OP.GG</strong>, to get statistics: champions (yours, and in champion select those
-    picked on either team), role, rank and the app's name.</li>
+    <li><strong>To OP.GG</strong>, to get statistics: champions (yours, those on your champion list, and in
+    champion select those picked or hovered on either team), role, rank and the app's name.</li>
     <li><strong>To Riot's Data Dragon</strong>, to get data and pictures for champions, items, runes and
     spells.</li>
   </ul>
@@ -60,9 +68,11 @@
   apply to what they do with it.</p>
 
   <h2>What stays on your computer</h2>
-  <p>The app saves your chosen rank, your settings, where you put the overlay's panels, and downloaded
-  statistics in its own folder. Deleting the folder
-  removes them.</p>
+  <p>The app saves your chosen rank, your champion list, your settings, where you put the overlay's panels,
+  the copy of your item sets and downloaded statistics in its own folder. Deleting the folder removes
+  them.</p>
+  <p>If you switch on "Start with Windows", it also adds one line to your Windows account's start-up list.
+  Switching it off removes the line.</p>
 
   <h2>This website</h2>
   <p>This website sets no cookies and uses no analytics. It is hosted on GitHub Pages, and GitHub records
